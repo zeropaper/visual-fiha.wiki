@@ -1,31 +1,44 @@
 # Setup
 
-```
+You will need node.js (version 4 or 6, with npm 3 would do) and then
+
+```sh
 git clone https://github.com/zeropaper/visual-fiha.git
 cd visual-fiha
+git checkout dev # assuming you want the possibly very broken version
 npm i
-npm i http-server
-
-http-server . # and open your browser at the given URL(s)
 ```
 
-In second terminal
+# Development server
 
-```
-npm run dev # will rebuild the scripts on file changes
-```
+Will rebuild and reload page automatically.
+**TODO:** For now, the web worker is not using webpack (__I__ bug on `[worker-loader](https://webpack.js.org/loaders/worker-loader/)`).
 
-Optionally, in third terminal
-
-```
-livereload . # if you don't have it… npm i livereload
+```sh
+npm run dev
 ```
 
-or
+## Test authoriting
 
+The actual setup is using require1k and runs statically (you may not even need a server, never tried).
 
+But it might come handy to use livereload. To do so:
+
+If needed, install livereload (globaly)
+
+```sh
+npm i -g livereload
 ```
-npm run pretest #
+
+And run it on the test folder
+
+```sh
+liverload test/
 ```
 
-and then (in your browser) go to the test folder (if livereload)
+
+# Build
+
+```sh
+npm run build
+```
