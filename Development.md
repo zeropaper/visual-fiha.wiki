@@ -11,7 +11,7 @@ npm i
 
 # Development server
 
-Will rebuild and reload page automatically.
+Will rebuild and reload page automatically.  
 **TODO:** For now, the web worker is not using webpack (__I__ bug on `[worker-loader](https://webpack.js.org/loaders/worker-loader/)`).
 
 ```sh
@@ -22,20 +22,21 @@ npm run dev
 
 The actual setup is using require1k and runs statically (you may not even need a server, never tried).
 
-But it might come handy to use livereload. To do so:
+But it might come handy to use livereload.  
+To do so:
 
-If needed, install livereload (globaly)
+If needed, install livereload (globaly).
 
 ```sh
 npm i -g livereload
 ```
 
-And run it on the test folder
+And run it on the test folder.
 
 ```sh
 liverload test/
 ```
-
+Appreciate the comfort of your favorite text editor.
 
 # Build
 
