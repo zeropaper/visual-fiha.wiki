@@ -11,35 +11,36 @@ npm i
 
 # Development server
 
-Will rebuild and reload page automatically.  
-**TODO:** For now, the web worker is not using webpack (__I__ bug on `[worker-loader](https://webpack.js.org/loaders/worker-loader/)`).
+Will rebuild and reload page as well as running karma tests automatically.  
 
 ```sh
-npm run dev
+npm run run:dev
 ```
 
 ## Test authoriting
 
-The actual setup is using require1k and runs statically (you may not even need a server, never tried).
-
-But it might come handy to use livereload.  
-To do so:
-
-If needed, install livereload (globaly).
+In order to speed up karma tests, you can use the `KARMA_PATTERN` environment variable like this:
 
 ```sh
-npm i -g livereload
+KARMA_PATTERN=**/region-view-spec.js npm run run:dev
 ```
-
-And run it on the test folder.
-
-```sh
-liverload test/
-```
-Appreciate the comfort of your favorite text editor.
 
 # Build
 
 ```sh
 npm run build
 ```
+
+# Key concepts
+
+If you have some _uh-oh_ or _mmmh_ moments while reading the documentation or the code,
+you might want to read the [Ampersand.js](https://ampersandjs.com) documentation.
+
+
+## Architecture
+
+### [[Controller|Controller]]
+
+### [[Worker|Worker]]
+
+### [[Screen|Screen]]
