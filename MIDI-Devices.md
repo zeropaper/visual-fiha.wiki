@@ -1,6 +1,12 @@
 # Supported MIDI devices
 
-The support of MIDI controllers is using the WebMIDI API. For each device, an abstraction
+- Korg
+  - [Kaos Pad 3](https://github.com/zeropaper/visual-fiha/blob/master/src/midi/devices/korg/kp3.js)
+  - [nanoKontrol2](https://github.com/zeropaper/visual-fiha/blob/master/src/midi/devices/korg/nk2.js)
+- Akai
+  - [LPD8](https://github.com/zeropaper/visual-fiha/blob/master/src/midi/devices/akai/lpd8.js)
+- Novation
+  - [Launchpad Mini](https://github.com/zeropaper/visual-fiha/blob/master/src/midi/devices/novation/lpm.js)
 
 # Adding a device
 
