@@ -2,7 +2,7 @@ Welcome to the Visual Fiha wiki!
 
 * [[Usage|Usage]]
 * [[Controller|Controller]]
-* [[Messanging|Messanging]]
+* [[Messaging|Messaging]]
 * [[Layer|Layer]]
   * [[Image layer|ImgLayer]]
   * [[Video layer|VideoLayer]]
