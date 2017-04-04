@@ -2,7 +2,6 @@ Welcome to the Visual Fiha wiki!
 
 * [[Usage|Usage]]
 * [[Controller|Controller]]
-* [[Messaging|Messaging]]
 * [[Layer|Layer]]
   * [[Image layer|ImgLayer]]
   * [[Video layer|VideoLayer]]
@@ -13,3 +12,5 @@ Welcome to the Visual Fiha wiki!
   * [[RGBA signal|RGBASignal]]
   * [[Beat signal|BeatSignal]]
 * [[Development|Development]]
+  * [[MIDI Devices|MIDI-Devices]]
+  * [[Messaging|Messaging]]
