@@ -1,0 +1,1 @@
+Feature idea? Feedback? Questions? [Let's chat!](https://gitter.im/visual-fiha/Lobby)
